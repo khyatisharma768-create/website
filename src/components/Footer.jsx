@@ -51,7 +51,7 @@ export default function Footer() {
             <ul className="space-y-3 font-body text-sm text-ivory/60">
               <li>Jaipur, Rajasthan, India</li>
               <li><a href="tel:7897238116" data-testid="footer-phone" className="hover:text-gold transition-colors">+91 78972 38116</a></li>
-              <li><a href="mailto:nitesh.bpl@gmail.com" data-testid="footer-email" className="hover:text-gold transition-colors">nitesh.bpl@gmail.com</a></li>
+              <li><a href="mailto:weavesofjaipur@gmail.com" data-testid="footer-email" className="hover:text-gold transition-colors">weavesofjaipur@gmail.com</a></li>
               <li>Mon – Sat · 10:00 – 19:00 IST</li>
             </ul>
           </div>

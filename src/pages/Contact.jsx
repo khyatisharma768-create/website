@@ -85,7 +85,7 @@ export default function Contact() {
                 <span className="w-11 h-11 border border-walnut/20 flex items-center justify-center text-gold"><Mail size={17} strokeWidth={1} /></span>
                 <div>
                   <p className="font-micro text-[9px] tracking-[0.35em] uppercase text-walnut/50">Email</p>
-                  <a href="mailto:nitesh.bpl@gmail.com" data-testid="contact-email-link" className="font-body text-base text-charcoal hover:text-gold transition-colors">nitesh.bpl@gmail.com</a>
+                  <a href="mailto:weavesofjaipur@gmail.com" data-testid="contact-email-link" className="font-body text-base text-charcoal hover:text-gold transition-colors">weavesofjaipur@gmail.com</a>
                 </div>
               </li>
               <li className="flex items-center gap-5">
